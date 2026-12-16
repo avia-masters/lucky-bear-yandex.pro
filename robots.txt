@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Allow: /images/
+Disallow: 
+
+Host: lucky-bear-yandex.pro
+Sitemap: https://lucky-bear-yandex.pro/sitemap.xml
